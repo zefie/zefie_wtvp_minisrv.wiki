@@ -2,11 +2,11 @@
 (of the service as seen by WebTV Viewer, as of minisrv v0.9.6)
 
 
-- ![Splash Page](https://wtv.zefie.com/gitimg/splash.png?)
+- ![Splash Page](https://wtv.zefie.com/gitimg/splash.png?epoch=1627201897)
    - WebTV Viewer reports its speed as 10mbit Ethernet
-- ![Home Page](https://wtv.zefie.com/gitimg/home.png?)
+- ![Home Page](https://wtv.zefie.com/gitimg/home.png?epoch=1627201897)
    - WebTV Viewer reports its speed as 10mbit Ethernet
-- ![Tricks Info Page 1](https://wtv.zefie.com/gitimg/tricks_info_censored_ssid.png?)
+- ![Tricks Info Page 1](https://wtv.zefie.com/gitimg/tricks_info_censored_ssid.png?epoch=1627201897)
    - The MiniSrv supports SSID censoring in both the logs and on displayed pages of the service. 
    - WebTV Viewer does not have actual hardware, so some information is missing in this screenshot.
 - ![Tricks Info Page 2](https://wtv.zefie.com/gitimg/tricks_info_2.png)
